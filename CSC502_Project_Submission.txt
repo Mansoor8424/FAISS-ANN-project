@@ -1,0 +1,19 @@
+CSC 502 Big Data Systems - Project Topic Submission
+
+Group Members: [Your Names and Student IDs]
+
+Project Description:
+For our project we are looking at approximate nearest neighbor (ANN) search and how it
+can be applied to large high-dimensional datasets. The basic problem is that doing exact
+nearest neighbor search gets really slow once you have millions or billions of vectors,
+which makes it impractical for anything that needs to run in real time. Our main paper is
+"Billion-scale similarity search with GPUs" by Johnson, Douze, and Jegou (2017) from
+IEEE Transactions on Big Data, which is the paper that introduced the FAISS library and
+showed how you can do fast similarity search at massive scale. We also plan to look at
+a couple supporting papers -- one on Product Quantization by Jegou et al. (2011) and
+one on HNSW graphs by Malkov & Yashunin (2018) -- to compare different approaches.
+Our plan is to implement a few different methods starting with a brute-force baseline and
+then moving to FAISS with IVF indexing, product quantization, and HNSW, and measure
+how they compare in terms of speed, recall, and memory usage on datasets of different
+sizes. This connects well to the big data themes in the course since these are the kinds
+of tradeoffs that come up in real systems like recommendation engines and semantic search.

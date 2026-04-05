@@ -1,0 +1,41 @@
+# Core dependencies
+numpy>=1.24.0
+scipy>=1.10.0
+pandas>=2.0.0
+
+# FAISS - choose one based on your system:
+faiss-cpu>=1.7.4  # For CPU-only systems
+# faiss-gpu>=1.7.4  # For GPU systems (requires CUDA)
+
+# Alternative ANN libraries
+hnswlib>=0.7.0
+annoy>=1.17.0
+
+# Machine Learning
+scikit-learn>=1.3.0
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+plotly>=5.14.0
+
+# Data processing
+h5py>=3.8.0
+tables>=3.8.0
+
+# Progress bars
+tqdm>=4.65.0
+
+# Configuration
+PyYAML>=6.0
+
+# Memory profiling
+memory-profiler>=0.61.0
+psutil>=5.9.0
+
+# Optional: For PySpark distributed baseline
+# pyspark>=3.4.0
+
+# Development
+jupyter>=1.0.0
+notebook>=6.5.0

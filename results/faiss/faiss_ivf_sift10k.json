@@ -1,0 +1,18 @@
+{
+  "dataset": "sift10k",
+  "k": 10,
+  "n_vectors": 10000,
+  "n_queries": 100,
+  "vector_dim": 128,
+  "method": "FAISS-IVF",
+  "metric": "l2",
+  "build_time": 0.08325028419494629,
+  "n_list": 100,
+  "n_probe": 10,
+  "query_time": 0.0023756027221679688,
+  "avg_query_time_ms": 0.023756027221679688,
+  "queries_per_second": 42094.580489763146,
+  "recall@1": 0.96,
+  "recall@10": 0.9790000000000001,
+  "total_query_time": 0.0023756027221679688
+}
